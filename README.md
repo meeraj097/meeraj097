@@ -25,6 +25,7 @@ I build Python applications that answer questions from source documents and SQL 
 | [Cloud Campus Registration](https://github.com/meeraj097/Cloud-Campus-Candidate-Registration-Web-App) | Java and Spring Boot candidate API, React frontend and PostgreSQL integration tests |
 | [Cloud Campus Infrastructure](https://github.com/meeraj097/cloud_campus_terraform) | Terraform modules for AWS networking, EKS, RDS and workload identity |
 | [Cloud Campus GitOps](https://github.com/meeraj097/fullstack-devops-application-gitops) | Kubernetes releases with Helm and Argo CD |
+| [Enterprise 3-Tier Web Application on AWS](https://github.com/meeraj097/aws-3tier-web-application.git) | Production-style highly available 3-tier web application on AWS |
 | [Jarvis Virtual Assistant](https://github.com/meeraj097/Virtual-Assistance-Project-Jarvis) | Python application development for reminders, weather and desktop automation |
 
 ### Engineering stack
