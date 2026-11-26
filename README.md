@@ -17,6 +17,11 @@ I’m an IT analyst in Hyderabad. Supporting networks and troubleshooting outage
 | [Cloud Campus GitOps](https://github.com/meeraj097/fullstack-devops-application-gitops) | Trace frontend and backend releases through Argo CD applications, Helm charts, Kubernetes services, and ingress. |
 | [Jarvis Virtual Assistant](https://github.com/meeraj097/Virtual-Assistance-Project-Jarvis) | Python modules organize reminders, news, weather, and browser automation around a desktop assistant. |
 
+### Data engineering & GenAI demos
+
+- [Runbook RAG](https://github.com/meeraj097/runbook-rag) retrieves operations runbooks and pairs answers with source excerpts. Compare lexical retrieval with local model generation and inspect the citation tests.
+- [Incident Analytics ETL](https://github.com/meeraj097/incident-analytics-etl) turns ticket exports into site-level resolution metrics. Replay a batch and inspect how late updates and invalid records are handled.
+
 ### Engineering stack
 
 **AI & GenAI**  
