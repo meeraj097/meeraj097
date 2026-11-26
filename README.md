@@ -1,6 +1,6 @@
 # Kakarla Meeraj
 
-**AI engineering · Data engineering · Analytics**
+**AI engineering · Data engineering · DevOps engineering · Analytics**
 
 I build Python applications that answer questions from source documents and SQL pipelines that turn raw records into trustworthy metrics. My current focus is retrieval-augmented generation, model evaluation, and data modeling. I also work with Java, Docker and AWS to ship the applications around those systems.
 
