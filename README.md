@@ -18,7 +18,7 @@ I build Python applications that answer questions from source documents and SQL 
 
 **[Tesla & GameStop Analytics](https://github.com/meeraj097/tesla-gamestop-dashboard)** — A financial analysis notebook collects stock-price history and revenue tables, cleans them with pandas, and plots each company’s price and revenue over time.
 
-## Backend and DevOps
+## DevOps and Backend
 
 | Project | Engineering focus |
 | --- | --- |
